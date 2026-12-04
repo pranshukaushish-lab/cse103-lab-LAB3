@@ -1,18 +1,11 @@
-# CSE103 Lab 3 - Git and GitHub
+# CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
-This repository contains my CSE103 Lab 3 practical work.
 
-## Student Details
-- Name: Pranshu Kaushish
-- Course: B.Tech Computer Science and Engineering
-- University: K.R. Mangalam University
+## Overview
 
-## Topics Covered
-- Git installation and configuration
-- Local repository creation
-- Git staging and commits
-- GitHub remote repository
-- Push and pull operations
-## GitHub Remote Update
+This repository contains lab work for **LAB 3** of the Computer Fundamentals & Career Pathways (CSE103) course at **K.R. Mangalam University**, Gurugram.
 
-This change was made directly on GitHub to practice git pull.
+The project demonstrates practical knowledge of Git, GitHub, version control, Python programming, and Markdown documentation.
+
+## Repository Structure
+
