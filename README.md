@@ -13,3 +13,6 @@ This repository contains my CSE103 Lab 3 practical work.
 - Git staging and commits
 - GitHub remote repository
 - Push and pull operations
+## GitHub Remote Update
+
+This change was made directly on GitHub to practice git pull.
